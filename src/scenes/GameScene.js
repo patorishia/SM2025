@@ -23,7 +23,7 @@ export class GameScene extends Phaser.Scene {
         this.load.audio('winSound', 'assets/audio/win1.wav');
         this.load.audio('gameOverSound', 'assets/audio/gameOver.mp3');
         this.load.audio('rocketSound', 'assets/audio/rocket.wav');
-        this.load.audio('loseSound', 'assets/audio/fire.mp3');
+        this.load.audio('loseSound', 'assets/audio/Fire.mp3');
         this.load.audio('backgroundMusic', 'assets/audio/bck.mp3');
 
         this.load.plugin(
